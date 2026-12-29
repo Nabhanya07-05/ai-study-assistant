@@ -1,6 +1,13 @@
 print("AI Study Assistant")
-print("This is my first project step.")
 
-topic = input("Enter a topic you want to study: ")
+notes = {
+    "api": "An API lets two software programs communicate.",
+    "python": "Python is a programming language used to build many kinds of software."
+}
 
-print(f"You asked about: {topic}")
+topic = input("Ask about API or Python: ").lower()
+
+if topic in notes:
+    print(notes[topic])
+else:
+    print("I don't have a note about that topic yet.")
